@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://laiwg.cn/sitemap.xml
